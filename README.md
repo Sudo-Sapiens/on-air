@@ -13,7 +13,7 @@ Don't have Homebrew? Run this first:
 
 Then:
 ```bash
-brew tap sudo-sapiens/tap
+brew tap sudosapienshq/tap
 brew install --cask on-air
 ```
 
@@ -49,7 +49,7 @@ macOS 13 or later. It will ask for calendar access on first launch.
 ## Build from source
 
 ```bash
-git clone https://github.com/Sudo-Sapiens/on-air.git
+git clone https://github.com/sudosapienshq/on-air.git
 cd on-air
 make build
 ```
